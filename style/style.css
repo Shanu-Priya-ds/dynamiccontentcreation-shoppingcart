@@ -29,3 +29,8 @@ body {
 .cart-item button {
   margin-left: 10px;
 }
+
+.deleteIcon{
+  margin-left: 0.5rem;;
+  width: 1.5%;
+}
